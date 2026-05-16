@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace BelajarWinform
+namespace BelajarWinform.Models
 {
     public class User
     {

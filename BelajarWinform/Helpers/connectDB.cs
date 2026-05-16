@@ -3,7 +3,7 @@ using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace BelajarWinform
+namespace BelajarWinform.Helpers
 {
     public class connectDB
     {
@@ -12,8 +12,8 @@ namespace BelajarWinform
             "Host=localhost;" +
             "Port=5432;" +
             "Username=postgres;" +
-            "Password=;" + //password kalian
-            "Database=;"; //database kalian
+            "Password=12345;" + //password kalian
+            "Database=pbo;"; //database kalian
         public static NpgsqlConnection GetConn() //ini method manggil database
         {
             NpgsqlConnection conn = new NpgsqlConnection(connString);
